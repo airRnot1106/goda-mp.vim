@@ -39,7 +39,7 @@
         plugin = goda-nix.lib.buildGodaPlugin pkgs {
           inherit version;
           src = ./.;
-          vendorHash = "sha256-v1b+wpIvsBIoZhvrzFDAZHTkAxhpJT4RxeQPGBV8o9I=";
+          vendorHash = "sha256-aoEOlPotx7LBZio3EMWHYkWbAxEicLGzRZDK/kd717c=";
           preBuild = ''
             rm -rf client/dist
             cp -r ${client} client/dist
