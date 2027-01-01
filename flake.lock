@@ -7,11 +7,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797079720,
-        "narHash": "sha256-DduwWBUTq+9d8oWTIzVIoO7QpC5KX3aFeupkNCW7Dj0=",
+        "lastModified": 1797653871,
+        "narHash": "sha256-pC730nnwzI0sTbmgXNzWfty4IePaujvJ+K6DDuIR228=",
         "owner": "airRnot1106",
         "repo": "goda.nix",
-        "rev": "b809bfc44d2dee3828f7e35e91d4590543633e3c",
+        "rev": "486f6fa2eda4511adc037b7a6f37661e0759d253",
         "type": "github"
       },
       "original": {
@@ -22,11 +22,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1797493581,
-        "narHash": "sha256-HMxPvn+E8xe2pPmMSAfY5wTMsLiTMo8adcwFCTZ0T9A=",
+        "lastModified": 1798117420,
+        "narHash": "sha256-3JbMOm22c9+edqJPdHHyrNy2zn7h1H2W5NJuYBT8C/M=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "1e69be93f90631933f1b6cb823bc985c152d2575",
+        "rev": "c6886d43ba48ee635b6fdd0959ce725b4d72efd2",
         "type": "github"
       },
       "original": {
